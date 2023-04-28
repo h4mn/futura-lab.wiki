@@ -1,0 +1,1 @@
+1. Vá para a pasta de componentes;
