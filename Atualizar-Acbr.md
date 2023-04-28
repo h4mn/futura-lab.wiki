@@ -1,6 +1,6 @@
 ## Atualizando Acbr
 
-1. Vá para a pasta de componentes;
+1. Vá para a pasta de Componentes/Acbr;
 
 ### CapCom
 
